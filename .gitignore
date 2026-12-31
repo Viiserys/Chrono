@@ -1,0 +1,12 @@
+# Kişisel çalışma verisi
+calisma_kaydi.csv
+durum.json
+kronometre.lock
+yedek/
+
+# Python ve derleme çıktıları
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
